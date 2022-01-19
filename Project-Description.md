@@ -1,1 +1,1 @@
-Welcome to the Featured-Location wiki!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>The objective is to develop a Progressive Web Application that looks good on any device. The application is a City Guide for Maryville, which offers users with essential city information and also saves time. The users can also add their favourite places in maryville by signing up in the Application and also like different locations.<b>
