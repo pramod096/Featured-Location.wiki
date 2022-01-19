@@ -3,7 +3,7 @@
 ## Team Members
 |Member|
 |:------:|
-|[Pramod Reddy Gonegari](https://github.com/pramod096) |
-| [Narendra Kumar Gunturu](https://github.com/Narendra-kumar-Gunturu) |
-| [Narsing Rao Nikitha Madhari](https://github.com/NikithaMN-05) |
-| [Abhilash Ramavaram](https://github.com/AbhiRam0099) |
+|[Pramod Reddy Gonegari](https://github.com/pramod096/Featured-Location/wiki/Pramod-Reddy-Gonegari) |
+| [Narendra Kumar Gunturu](https://github.com/pramod096/Featured-Location/wiki/Narendra-Kumar-Gunturu) |
+| [Narsing Rao Nikitha Madhari](https://github.com/pramod096/Featured-Location/wiki/Nikitha-Madhari) |
+| [Abhilash Ramavaram](https://github.com/pramod096/Featured-Location/wiki/Abhilash-Ramavaram) |
