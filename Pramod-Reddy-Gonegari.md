@@ -1,2 +1,5 @@
+#### Thursday, January 20, 2022
+- I am working on POST API request to send user singup data to mongo.
+
 #### Wednesday, January 19, 2022
-- Created my Wiki Page.
+- I created my Wiki Page.
