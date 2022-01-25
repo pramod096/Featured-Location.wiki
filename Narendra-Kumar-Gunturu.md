@@ -1,3 +1,7 @@
+Monday, January 24, 2022
+
+* I'm working on Authorization of the user.
+
 Thursday, January 20, 2022
 
 * I'm working on functionality to authorize user.
