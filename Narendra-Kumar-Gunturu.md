@@ -1,3 +1,11 @@
+### Wednesday, February 2, 2022
+
+I worked on sending the image to cloudinary
+
+### Friday, January 28, 2022
+
+I worked on Implementation of Cloudinary
+
 ### Monday, January 24, 2022
 
 * I'm working on Authorization of the user.
