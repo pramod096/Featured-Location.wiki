@@ -1,3 +1,10 @@
+#### Wednesday, February 9, 2022
+
+#### Monday, February 7, 2022
+- I Learned the basics of Swagger and how to implement API'S in the Swagger UI.
+- [Created yaml file](https://github.com/pramod096/swagger-featuredlocation-doc/commit/860f1b2fdad51c20bdbb0a7e4ab11e54dea23e5b)
+- [Swagger Tutorial Playlist](https://www.youtube.com/playlist?list=PLnBvgoOXZNCN0E_oNPrY1wfPhYIXpKbMS)
+
 #### Wednesday, February 2, 2022
 - This week, I worked how to store images in a database, which as given as input by users while adding a new location. I had to learn a lot of concepts to understand how images can be stored in database and took a lot of debugging. Now, we can successfully store images in Cloudinary and the image url is stored in Mongo.
 
