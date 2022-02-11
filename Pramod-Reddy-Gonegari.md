@@ -4,7 +4,7 @@
 - [Swagger Tutorial Playlist](https://www.youtube.com/playlist?list=PLnBvgoOXZNCN0E_oNPrY1wfPhYIXpKbMS)
 
 #### Wednesday, February 2, 2022
-- This week, I worked how to store images in a database, which as given as input by users while adding a new location. I had to learn a lot of concepts to understand how images can be stored in database and took a lot of debugging. Now, we can successfully store images in Cloudinary and the image url is stored in Mongo.
+- This week, I worked how to store images in a database, which as given as input by users while adding a new location. I had to learn a lot of concepts to understand how images can be stored in database and took a lot of debugging. Now, we can successfully store images in [Cloudinary](https://github.com/pramod096/Featured-Location/commit/3d54be18b3e85c9fbc3c63325b2f044117ff3e59) and the image url is stored in Mongo.
 
 #### Friday, January 28, 2022
 - Fixed vulnerabilties in some node modules of the application by updating them to stable versions.
