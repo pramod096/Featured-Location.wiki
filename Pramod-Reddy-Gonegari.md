@@ -1,10 +1,15 @@
+#### Thursday, February 10, 2022
+- I had setup auth0 and implemented authentication and authorization. The user can login using github and the UI changes based on the user authentication.
+- [Auth0 Implementation](https://github.com/pramod096/Featured-Location/commit/981cf2341f42df19a241b17e8a487937198439b6)
+
 #### Monday, February 7, 2022
 - I Learned the basics of Swagger and how to implement API'S in the Swagger UI.
 - [Created yaml file](https://github.com/pramod096/swagger-featuredlocation-doc/commit/860f1b2fdad51c20bdbb0a7e4ab11e54dea23e5b)
 - [Swagger Tutorial Playlist](https://www.youtube.com/playlist?list=PLnBvgoOXZNCN0E_oNPrY1wfPhYIXpKbMS)
 
 #### Wednesday, February 2, 2022
-- This week, I worked how to store images in a database, which as given as input by users while adding a new location. I had to learn a lot of concepts to understand how images can be stored in database and took a lot of debugging. Now, we can successfully store images in [Cloudinary](https://github.com/pramod096/Featured-Location/commit/3d54be18b3e85c9fbc3c63325b2f044117ff3e59) and the image url is stored in Mongo.
+- This week, I worked how to store images in a database, which as given as input by users while adding a new location. I had to learn a lot of concepts to understand how images can be stored in database and took a lot of debugging. Now, we can successfully store images in Cloudinary and the image url is stored in Mongo.
+- [Installed Cloudinary](https://github.com/pramod096/Featured-Location/commit/3d54be18b3e85c9fbc3c63325b2f044117ff3e59)
 
 #### Friday, January 28, 2022
 - Fixed vulnerabilties in some node modules of the application by updating them to stable versions.
