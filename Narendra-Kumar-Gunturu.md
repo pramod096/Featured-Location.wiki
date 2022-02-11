@@ -1,3 +1,7 @@
+### Thursday, February 10, 2022
+
+I worked on add Location and post Location Modules.
+
 ### Wednesday, February 2, 2022
 
 I worked on sending the image to cloudinary
