@@ -1,3 +1,7 @@
+#### Wednesday, February 16, 2022
+- Developed the script to get the user input for add location and send it as a Form Data to Location Service.
+- [Code to send new Location data to api](https://github.com/pramod096/Featured-Location/commit/ba728147d1d46a23b5af015d0096054cfc1ce6fe)
+
 #### Monday, February 14, 2022
 - I had created the UI and all the input fields for adding a new location. It also contains a file input type where user can upload an image to the cloud.
 - [Created UI for Adding new Location](https://github.com/pramod096/Featured-Location/commit/c3d1487a1b4a2899db9d848953aa6ff13a8bb1fe)
