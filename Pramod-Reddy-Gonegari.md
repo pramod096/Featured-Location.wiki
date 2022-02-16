@@ -1,3 +1,7 @@
+#### Monday, February 14, 2022
+- I had created the UI and all the input fields for adding a new location. It also contains a file input type where user can upload an image to the cloud.
+- [Created UI for Adding new Location](https://github.com/pramod096/Featured-Location/commit/c3d1487a1b4a2899db9d848953aa6ff13a8bb1fe)
+
 #### Thursday, February 10, 2022
 - I had setup auth0 and implemented authentication and authorization. The user can login using github and the UI changes based on the user authentication.
 - [Auth0 Implementation](https://github.com/pramod096/Featured-Location/commit/981cf2341f42df19a241b17e8a487937198439b6)
