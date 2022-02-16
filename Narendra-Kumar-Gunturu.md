@@ -1,14 +1,22 @@
+### Monday, February 16, 2022
+
+* I worked on get and post methods of user data modules and started Documentation for methods and components of my application.
+
+* [Link for Vuese.config](https://github.com/pramod096/Featured-Location/blob/main/ui/vuese.config.js)
+* [Link for UserService.js](https://github.com/pramod096/Featured-Location/blob/main/ui/src/UserService.js)
+
 ### Thursday, February 10, 2022
 
-I worked on add Location and post Location Modules.
+* I worked on add Location and post Location Modules.
+* [PostLocation](https://github.com/pramod096/Featured-Location/commit/b56aef055af658f5a171fc990ab730c6a7052614)
 
-### Wednesday, February 2, 2022
+### Monday, February 7, 2022
 
-I worked on sending the image to cloudinary
+* I worked on sending the image to cloudinary
+* [Link for sending image](https://github.com/pramod096/Featured-Location/commit/f8222544fd81d565b1ebb3a3684e17fac032ed3a)
 
-### Friday, January 28, 2022
-
-I worked on Implementation of Cloudinary
+* Worked on Implementation of Cloudinary
+* [Added Cloudinary](https://github.com/pramod096/Featured-Location/commit/0da179ef8b50e2b0e21c3437190e2be29d6e3614)
 
 ### Monday, January 24, 2022
 
