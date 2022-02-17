@@ -1,3 +1,13 @@
+### Wednesday, February 9, 2022
+- Done coding for signup template 
+[commit1](https://github.com/pramod096/Featured-Location/commit/850c54b8d15d8a2d6041377572791f6329dfda40)
+- Developed a script where the user data will be sent to API
+[commit2](https://github.com/pramod096/Featured-Location/commit/8113d5f3917c03cf476ff280fa96598c5b6b7a3d)
+-Resolved all location name issue
+[commit 3](https://github.com/pramod096/Featured-Location/commit/f0662af086c23a26e9eabc02240b8aaf67ce3d84)
+
+
+
 ### Thursday, February 3, 2022
 - Integrated user data into database and login
 [commit1](https://github.com/pramod096/Featured-Location/commit/a68189ed96e2e489bd2b5848f37928f3d2dad1ea)
