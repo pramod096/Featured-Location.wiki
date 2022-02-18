@@ -1,3 +1,7 @@
+#### Friday, February 18, 2022
+- I have learned about GitHub Actions and also implemented auto format in our Repo using Prettier GitHub Action.
+- [Implemented Auto Format GitHub Action](https://github.com/pramod096/Featured-Location/commit/2b5b3ccb355c9f5f5d2860d96119a049e7ad223f)
+
 #### Wednesday, February 16, 2022
 - Developed the script to get the user input for add location and send it as a Form Data to Location Service.
 - [Code to send new Location data to api](https://github.com/pramod096/Featured-Location/commit/ba728147d1d46a23b5af015d0096054cfc1ce6fe)
