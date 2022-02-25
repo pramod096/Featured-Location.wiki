@@ -1,3 +1,15 @@
+### Wednesday, February 16, 2022
+- Created Edit location template
+[commit1](https://github.com/pramod096/Featured-Location/commit/0d041dddbc562a1062989bf916a95bb163f07ac1)
+- Created styles for  Edit location template
+[commit2](https://github.com/pramod096/Featured-Location/commit/7bebed0d35ef7cb49d5a7ee7ce4281a56410516e)
+-Created scripts for Edit location template
+[commit 3](https://github.com/pramod096/Featured-Location/commit/88cfbf61973e8c4a5870fa4f051408d2d4e61926)
+-Created path for Edit location
+[commit 4](https://github.com/pramod096/Featured-Location/commit/30e8c41aa536bcd371112d8e6e70b205414ba592)
+
+
+
 ### Wednesday, February 9, 2022
 - Done coding for signup template 
 [commit1](https://github.com/pramod096/Featured-Location/commit/850c54b8d15d8a2d6041377572791f6329dfda40)
