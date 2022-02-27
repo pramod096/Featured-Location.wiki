@@ -1,3 +1,11 @@
+#### Friday, February 26, 2022
+- I had implemented an API, which updates the likes from users to a specific location and stores in the database permanently.
+- [Store Location Like Count in Database](https://github.com/pramod096/Featured-Location/commit/4099b369222f577f96442df0c96c79247e07103d)
+
+#### Wednesday, February 23, 2022
+- I worked on the Backend API to edit a location which can also change the image of the Location.
+- [API to Edit Location](https://github.com/pramod096/Featured-Location/commit/7a767a8fa097c8b5e66d0bc7dfd21ab79ae5d987)
+
 #### Friday, February 18, 2022
 - I have learned about GitHub Actions and also implemented auto format in our Repo using Prettier GitHub Action.
 - [Implemented Auto Format GitHub Action](https://github.com/pramod096/Featured-Location/commit/2b5b3ccb355c9f5f5d2860d96119a049e7ad223f)
