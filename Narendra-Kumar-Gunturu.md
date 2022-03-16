@@ -1,3 +1,13 @@
+
+
+### Saturday, February 26, 2022
+
+* Worked with Pramod on the modules of Deleting the static Images, Global box sizing and Storing the locations Using API's
+
+### Tuesday, February 22, 2022
+
+* Worked with Pramod on the Module of API to edit a location.
+
 ### Monday, February 16, 2022
 
 * I worked on get and post methods of user data modules and started Documentation for methods and components of my application.
