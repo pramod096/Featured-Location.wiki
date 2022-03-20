@@ -1,3 +1,12 @@
+### Wednesday, March 18, 2022
+- Model for  edit location created 
+[commit1](https://github.com/pramod096/Featured-Location/commit/1bfc90fbfb295c35a8fde08f052e60c35f8f64e2)
+- Model for delete location created 
+[commit2](https://github.com/pramod096/Featured-Location/commit/1bfc90fbfb295c35a8fde08f052e60c35f8f64e2)
+-Method to hit the edit location api
+[commit 3](https://github.com/pramod096/Featured-Location/commit/e821ac440949a43e8adae148a10b906495f80192)
+-Method to hit the delete location api
+[commit 4](https://github.com/pramod096/Featured-Location/commit/30e8c41aa536bcd371112d8e6e70b205414ba592)
 ### Wednesday, February 16, 2022
 - Created Edit location template
 [commit1](https://github.com/pramod096/Featured-Location/commit/0d041dddbc562a1062989bf916a95bb163f07ac1)
