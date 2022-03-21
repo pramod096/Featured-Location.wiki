@@ -2,6 +2,10 @@ Welcome to my Page!
 
 Thursday, January 20, 2022, I have created my Wiki Page.
 
+## March 17,2022
+Worked on documentation in readme.
+[application documentation](https://github.com/pramod096/Featured-Location/commit/bcf8e24246bd94a0e050ee2682015188aac560ae)
+
 ## February 26,2022
 Worked on displaying locations randomly.
 [random location](https://github.com/pramod096/Featured-Location/commit/774b8838e8b9c76bf25c4922bcf77403a223943b)
