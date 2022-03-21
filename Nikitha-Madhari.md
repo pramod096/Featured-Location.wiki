@@ -2,8 +2,11 @@ Welcome to my Page!
 
 Thursday, January 20, 2022, I have created my Wiki Page.
 
+## March 18,2022
+Checked API's Post, delete, put, patch.
+
 ## March 17,2022
-Worked on documentation in readme.
+Worked on documentation in the readme.
 [application documentation](https://github.com/pramod096/Featured-Location/commit/bcf8e24246bd94a0e050ee2682015188aac560ae)
 
 ## February 26,2022
