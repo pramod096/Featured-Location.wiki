@@ -1,4 +1,15 @@
+### Saturday, March 19, 2022
 
+* Did the Documentation for all the methods in components.
+* [Documentation](https://github.com/pramod096/Featured-Location/commit/f061fb891e91ddafceb529624f5c6d43418e8f20)
+* Aligned Footer to center
+* [Adjust Footer](https://github.com/pramod096/Featured-Location/commit/a9f31ee349d8a47f9f3c56559d09eb69f64afb23)
+* Resize Buttons and Font
+* [Adjust Buttons and Font](https://github.com/pramod096/Featured-Location/commit/5407f559a732efaabda856433bb8a2c7c293d7e8)
+* Default Cursor on hover
+* [Adjust Cursor](https://github.com/pramod096/Featured-Location/commit/05e8f55fa4b19f9063b845e85a1fc3e81e95f3e9)
+* Did the Application Documentation
+* [Application Documentation](https://github.com/pramod096/Featured-Location/commit/0d5c982f5652732ed21ecaddc0a30b2679259959)
 
 ### Saturday, February 26, 2022
 
