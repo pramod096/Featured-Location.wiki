@@ -1,3 +1,7 @@
+#### Monday, February 28, 2022
+- I had worked on dynamically changing the location on edit page, when the user changes a location, the edit page displays the details on current location in the input fields.
+- [Dynamically change location](https://github.com/pramod096/Featured-Location/commit/2e2bfedb734896ce0164fd4b08e2342e2787a3cd)
+
 #### Friday, February 26, 2022
 - I had implemented an API, which updates the likes from users to a specific location and stores in the database permanently.
 - [Store Location Like Count in Database](https://github.com/pramod096/Featured-Location/commit/4099b369222f577f96442df0c96c79247e07103d)
