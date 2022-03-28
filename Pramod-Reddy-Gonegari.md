@@ -1,6 +1,26 @@
-#### Monday, February 28, 2022
+#### Monday, March 21, 2022
+- Checked any security issues in the npm modules using snyk and fixed the vulnerabilities with the help of snyk.
+- [Updated Vulnerable npm modules](https://github.com/pramod096/Featured-Location/commit/8080aed1793ea99a904b4beeb651c1aede9cb2a0)
+
+#### Friday, March 18, 2022
+- Handled any errors or missing user inputs using window alerts and adjusted sizing for fonts and buttons.
+- [Error Handling](https://github.com/pramod096/Featured-Location/commit/ab4bbdca59befc40ae08eae7eb6b0f1b491b8699)
+
+#### Monday, March 14, 2022
 - I had worked on dynamically changing the location on edit page, when the user changes a location, the edit page displays the details on current location in the input fields.
 - [Dynamically change location](https://github.com/pramod096/Featured-Location/commit/2e2bfedb734896ce0164fd4b08e2342e2787a3cd)
+
+## SPRING BREAK
+
+#### Friday, March 4, 2022
+- I have learned more about heroku deployment pipelines and have automated several stages of environments to develop, test and final release.
+
+#### Wednesday, March 2, 2022
+- I have worked on implementing Codacy and trying to reduce some of the vulnerabilities using the suggestions from Codacy
+
+#### Monday, February 28, 2022
+- I had fixed an issue with google analytics, which does not update the website visits and made it to work properly.
+- [Scripts for Google Analytics](https://github.com/pramod096/Featured-Location/commit/fb5a68c0381076309d95c100354dc23f683c7953)
 
 #### Friday, February 26, 2022
 - I had implemented an API, which updates the likes from users to a specific location and stores in the database permanently.
