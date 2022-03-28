@@ -1,3 +1,7 @@
+#### Wednesday, March 23, 2022
+- Completed implementing all the requirements and functionalites and generated a build to complete final testing.
+- [Deployment Build](https://github.com/pramod096/Featured-Location/commit/2fb8be92288223b1d65c99dcb73c67830d2e9a68)
+
 #### Monday, March 21, 2022
 - Checked any security issues in the npm modules using snyk and fixed the vulnerabilities with the help of snyk.
 - [Updated Vulnerable npm modules](https://github.com/pramod096/Featured-Location/commit/8080aed1793ea99a904b4beeb651c1aede9cb2a0)
