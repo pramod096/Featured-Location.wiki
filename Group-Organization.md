@@ -14,23 +14,25 @@ Computer, Tablet or Phone - it will look great!***
 
 ## Team Meetings
 
+- #### Friday March 25, 2022
+   - Share final thoughts, discuss on how to plan, divide and prepare for the presentation.
 
+- #### Monday March 21, 2022
+   - Discuss about any pending functionalities to implement and test together the entire application.
 
-## Contribution Updates
-- ### Pramod Reddy Gonegari
+- #### Wednesday March 16, 2022
+   -  Work together to plan a review template and share the tasks to review.
 
+### SPRING BREAK
 
+- #### Friday February 18, 2022
+   -  Finalizing any changes to the UI and Backend APIs and discuss what to implement with Github actions.
 
+- #### Monday February 7, 2022
+   -  Plan on how to implement documentation sites and ideas on what technologies to use for each documentation.
 
-- ### Narendra Kumar Gunturu
+- #### Friday February 4, 2022
+   - Share each team members progress or any difficulties, and help to implement auth0.
 
-
-
-
-- ### Nikitha Madhari
-
-
-
-
-
-- ### Abhilash Ramavaram
+- #### Wednesday January 19, 2022
+   - Discuss about all the project functionalities and finalize pending the tasks to be shared among team members.
