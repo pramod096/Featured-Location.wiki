@@ -18,6 +18,7 @@
 
 #### Friday, March 4, 2022
 - I have learned more about heroku deployment pipelines and have automated several stages of environments to develop, test and final release.
+![heroku](https://github.com/pramod096/Proposal-4B/blob/main/images/heroku.png)
 
 #### Wednesday, March 2, 2022
 - I have worked on implementing Codacy and trying to reduce some of the vulnerabilities using the suggestions from Codacy
@@ -25,6 +26,7 @@
 #### Monday, February 28, 2022
 - I had fixed an issue with google analytics, which does not update the website visits and made it to work properly.
 - [Scripts for Google Analytics](https://github.com/pramod096/Featured-Location/commit/fb5a68c0381076309d95c100354dc23f683c7953)
+![Analytics](https://github.com/pramod096/Proposal-4B/blob/main/images/analytics.png)
 
 #### Friday, February 26, 2022
 - I had implemented an API, which updates the likes from users to a specific location and stores in the database permanently.
@@ -54,6 +56,7 @@
 - I Learned the basics of Swagger and how to implement API'S in the Swagger UI.
 - [Created yaml file](https://github.com/pramod096/swagger-featuredlocation-doc/commit/860f1b2fdad51c20bdbb0a7e4ab11e54dea23e5b)
 - [Swagger Tutorial Playlist](https://www.youtube.com/playlist?list=PLnBvgoOXZNCN0E_oNPrY1wfPhYIXpKbMS)
+![Swagger](https://github.com/pramod096/Proposal-4B/blob/main/images/swagger.png)
 
 #### Wednesday, February 2, 2022
 - This week, I worked how to store images in a database, which as given as input by users while adding a new location. I had to learn a lot of concepts to understand how images can be stored in database and took a lot of debugging. Now, we can successfully store images in Cloudinary and the image url is stored in Mongo.
