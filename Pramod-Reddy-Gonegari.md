@@ -1,3 +1,9 @@
+#### Friday, March 25, 2022
+- I had written test cases for all the components using jest and have generated the code coverage and directed it to another [repository](https://github.com/pramod096/jest-testcoverage-featuredlocation).
+- [Test Cases](https://github.com/pramod096/Featured-Location/commit/de283da3e9f146a5a628311248c4643780a3c76c)
+- ![Coverage](https://github.com/pramod096/Proposal-4B/blob/main/images/coverage.png)
+
+
 #### Wednesday, March 23, 2022
 - Completed implementing all the requirements and functionalites and generated a build to complete final testing.
 - [Deployment Build](https://github.com/pramod096/Featured-Location/commit/2fb8be92288223b1d65c99dcb73c67830d2e9a68)
