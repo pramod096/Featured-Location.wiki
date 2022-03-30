@@ -1,8 +1,4 @@
-### Quality Review
-
-### Section 03 Group 02(Notify MyHabit) Web Application Review by Group 02(Featured Location)
-
- 
+### Quality Review 
 
 ***The application is reviewed based on the work of group members according to the requirements. Each requirement is reviewed as a User Story and assigned a specific scenario, for which the acceptance criteria must be met.***
 
