@@ -5,8 +5,32 @@
 |:------:|
 |[Pramod Reddy Gonegari](https://github.com/pramod096/Featured-Location/wiki/Pramod-Reddy-Gonegari) |
 | [Narendra Kumar Gunturu](https://github.com/pramod096/Featured-Location/wiki/Narendra-Kumar-Gunturu) |
-| [Narsing Rao Nikitha Madhari](https://github.com/pramod096/Featured-Location/wiki/Nikitha-Madhari) |
+| [Nikitha Madhari](https://github.com/pramod096/Featured-Location/wiki/Nikitha-Madhari) |
 | [Abhilash Ramavaram](https://github.com/pramod096/Featured-Location/wiki/Abhilash-Ramavaram) |
 
 ***Relax, all of our websites are 'Responsive'.
 Computer, Tablet or Phone - it will look great!***
+
+
+## Team Meetings
+
+
+
+## Contribution Updates
+- ### Pramod Reddy Gonegari
+
+
+
+
+- ### Narendra Kumar Gunturu
+
+
+
+
+- ### Nikitha Madhari
+
+
+
+
+
+- ### Abhilash Ramavaram
