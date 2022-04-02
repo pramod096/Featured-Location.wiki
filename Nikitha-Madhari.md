@@ -2,6 +2,9 @@ Welcome to my Page!
 
 Thursday, January 20, 2022, I have created my Wiki Page.
 
+## March 1,2022
+Worked on adding instructions to run both front end and back end. And also execute test cases.
+
 ## March 23,2022
 Checked whether the application is responsive or not, And fixed it. [fixed button](https://github.com/pramod096/Featured-Location/commit/fd47262b87a87fb4227de7859c55f507ad43a36f)
 
