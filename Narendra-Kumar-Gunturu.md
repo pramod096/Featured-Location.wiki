@@ -1,3 +1,7 @@
+### Monday, March 21, 2022
+
+* Fixed the vulnerabilities and checked the security issues.
+
 ### Saturday, March 19, 2022
 
 * Did the Documentation for all the methods in components.
