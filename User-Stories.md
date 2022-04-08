@@ -1,6 +1,6 @@
 ### Quality Review 
 
-***The application is reviewed based on the work of group members according to the requirements. Each requirement is reviewed as a User Story and assigned a specific scenario, for which the acceptance criteria must be met.***
+***The application is reviewed based according to the client requirements. Each requirement is reviewed as a User Story and assigned a specific scenario, for which the acceptance criteria must be met.***
 
  
 
